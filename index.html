@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us - Welding & Fabrication</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body, html {
+      height: 100%;
+      overflow-x: hidden;
+    }
+
+    /* Background video */
+    .background-video {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    /* Dark overlay */
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.65);
+      z-index: 0;
+    }
+
+    /* Main content */
+    .about-container {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 100px 20px 80px;
+      color: #fff;
+      animation: fadeIn 2s ease;
+    }
+
+    .about-container h1 {
+      font-size: 2.5em;
+      margin-bottom: 15px;
+      color: #ffb400;
+      letter-spacing: 2px;
+    }
+
+    .about-container p {
+      max-width: 700px;
+      font-size: 1.1em;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .about-container h2 {
+      margin-top: 25px;
+      font-size: 1.4em;
+      color: #ffb400;
+    }
+
+    /* Call button */
+    .call-btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 30px;
+      background-color: #ffb400;
+      color: #000;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .call-btn:hover {
+      background-color: #fff;
+      color: #000;
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Mobile optimization */
+    @media (max-width: 600px) {
+      .about-container h1 {
+        font-size: 2em;
+      }
+      .about-container p {
+        font-size: 1em;
+      }
+      .call-btn {
+        padding: 10px 25px;
+        font-size: 1em;
+      }
+    }
+    img{
+      width: 400px;
+      height: 300px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Replace 'your-video.mp4' with your welding background video -->
+  <video autoplay muted loop class="background-video">
+    <source src="istockphoto-2185578931-640_adpp_is.mp4" type="video/mp4">
+    Your browser does not support HTML5 video.
+  </video>
+
+  <div class="overlay"></div>
+
+  <section class="about-container">
+    <h1>About Us</h1>
+    <p>
+      At <strong>Counter metals & Fabrication</strong>, we specialize in high-quality welding, custom metal design, and strong, lasting fabrications. 
+      With years of hands-on experience, we combine craftsmanship and precision to bring your metalwork visions to life.
+      We provides high quality items and services to all our clients and of good and different styles and designs
+    </p>
+
+    <h2>Our Mission</h2>
+    <p>
+      To deliver durable, innovative, and beautiful metal solutions that exceed customer expectations and stand the test of time.
+    </p>
+
+    <h2>Why Choose Us?</h2>
+    <p>
+      Skilled experts, quality materials, creative designs, and reliable customer service — that’s what sets us apart.
+    </p>
+    <h2>Location</h2>
+    <p>We are located at Bungoma , Kenya at Bungoma town just opposite the stage</p>
+    <img src="520237444_1271646681416840_6659236903684681508_n.jpg">
+
+    <a href="tel:+254726612968" class="call-btn">Call Us Now 0726612968</a>
+  </section>
+
+</body>
+</html>
+
